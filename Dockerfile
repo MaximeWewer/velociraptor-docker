@@ -13,10 +13,10 @@
 # ---- fetch + verify stage ----
 FROM alpine:3.24 AS fetch
 
-ARG VELO_VERSION=v0.77.4
+ARG VELO_VERSION=v0.77.6
 # sha256 of the release asset velociraptor-${VELO_VERSION}-linux-amd64-musl.gz (pinned,
 # verified at build). Since v0.77.3 Velocidex only publishes the gzipped binary.
-ARG VELO_SHA256=dc093453cd9e2da8778fed58f165fdc040f9484fd199814b6ddb0fc29b665b10
+ARG VELO_SHA256=468ad9e708e30155d3616d02ab50d9e5031d2b28b42cf6c456cc6761b43fbf5d
 ARG TARGETARCH=amd64
 
 RUN apk add --no-cache curl
